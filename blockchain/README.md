@@ -1,0 +1,1 @@
+// After all necessary installation is done and environment setup is done the code and contracts need to be svaed in a file with same name  for execution.The relevant python scripts should be used for the web run and verification process.
